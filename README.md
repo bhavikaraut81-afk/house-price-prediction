@@ -37,6 +37,8 @@ python src/model.py
 * RMSE Score
 * R² Score
 * Graph: Actual vs Predicted Prices
+* <img width="798" height="691" alt="Screenshot 2026-04-18 180454" src="https://github.com/user-attachments/assets/14ca460b-b840-4f11-8404-600b7b455e6e" />
+
 
 ## 💾 Model
 
